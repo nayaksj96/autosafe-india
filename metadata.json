@@ -1,0 +1,7 @@
+{
+  "name": "AutoSafe India",
+  "description": "A web application for ensuring passenger safety by providing transparent details of auto and taxi drivers in India via QR code scanning. Features separate portals for the public, drivers, and administrators.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
